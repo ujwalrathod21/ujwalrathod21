@@ -63,3 +63,12 @@ Here are some ideas to get you started:
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,c,python,html,css,js,git,github,vscode" />
 </p>
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ujwalrathod21&show_icons=true&theme=tokyonight" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujwalrathod21&layout=compact&theme=tokyonight" width="48%" />
+
+</div>
