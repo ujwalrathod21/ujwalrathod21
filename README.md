@@ -1,5 +1,49 @@
-## Hi there 👋
+# Hey, I'm Ujwal Rathod! 👋
 
+### 💻 Computer Science Engineering Student | Aspiring Software Developer
+
+Welcome to my GitHub profile!
+
+I'm a B.Tech Computer Science Engineering student passionate about programming, problem-solving, and building projects.
+
+- 🎓 Currently pursuing B.Tech in Computer Science
+- 🌱 Learning Data Structures & Algorithms
+- 💻 Exploring Web Development
+- 🚀 Building projects and improving my coding skills
+- 🎯 Working towards becoming a skilled software developer
+
+### 🛠️ Tech Stack
+
+**Languages**
+- C
+- C++
+- Python
+- JavaScript (Learning)
+
+**Web Development**
+- HTML5
+- CSS3
+- JavaScript
+
+**Tools**
+- Git & GitHub
+- VS Code
+
+### 📂 My Projects
+
+- 🌐 [My First Website](https://github.com/ujwalrathod21/my-first-website69)
+- 📅 [Timetable Project](https://github.com/ujwalrathod21/TIMETABLE)
+- 🚀 [PappyaWorld](https://github.com/ujwalrathod21/PappyaWorld)
+
+### 📫 Connect With Me
+
+- GitHub: [@ujwalrathod21](https://github.com/ujwalrathod21)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+*Always learning. Always building. Always improving.*
 <!--
 **ujwalrathod21/ujwalrathod21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
