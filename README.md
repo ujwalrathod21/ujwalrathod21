@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="banner.png" width="100%">
+</div>
 # Hey, I'm Ujwal Rathod! 👋
 
 ### 💻 Computer Science Engineering Student | Aspiring Software Developer
